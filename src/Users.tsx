@@ -1,24 +1,19 @@
-import React from 'react';
-import User from './User';
-
-interface User{
-    name: string
-    isLoggedIn: boolean
-}
+import UserComponent from './User';
+import type { User } from './types';
 
 const users: User[] = [
-   { name: 'Omar Sani', isLoggedIn: true},
-   { name: 'Dumur Sani', isLoggedIn: true},
-   { name: 'Jamar Sani', isLoggedIn: false},
-   { name: 'Dj Sani', isLoggedIn: true},
-]
+    { name: 'Omar Sani', isLoggedIn: true },
+    { name: 'Dumur Sani', isLoggedIn: true },
+    { name: 'Jamar Sani', isLoggedIn: false },
+    { name: 'Dj Sani', isLoggedIn: true },
+];
 
 const Users = () => {
     return (
         <div>
-            {
-                users.map(user => <User user={user}></User>)
-            }
+            {users.map(user => (
+                <UserComponent user={user} />
+            ))}
         </div>
     );
 };

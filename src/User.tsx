@@ -1,12 +1,10 @@
-import React from 'react';
+import type { User as UserType } from './types';
 
-interface UserP {
-    user: {
-        name: string;
-    };
+interface UserProps {
+    user: UserType;
 }
 
-const User = ({ user }: UserP) => {
+const User = ({ user }: UserProps) => {
     return (
         <div>
             <h3>User: {user.name}</h3>
